@@ -1,0 +1,101 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@700');
+
+/* Fontawesome */
+@import url('https://use.fontawesome.com/releases/v6.1.2/css/all.css');
+
+/* Utilities */
+body {
+  margin: 0;
+  font-family: Open Sans;
+}
+
+h1, h2, h3, h4 {
+  font-family: Poppins;
+}
+
+a {
+  text-decoration: none;
+}
+
+.banner {
+  background-image: url(../images/background.png);
+  background-size: cover;
+  background-position: center;
+  padding: 200px 0;
+  display: block;
+}
+.banner h1{
+  color: white;
+  display: block;
+  font-weight: bold;
+}
+.banner p {
+  color: white;
+  font-size: 20px;
+  opacity: .7;
+}
+.container {
+  width: 500;
+  margin-left: 180px;
+}
+.btn{
+  color: white;
+  background-color:#1EDD88 ;
+  padding: 18px 38px;
+  border-radius: 50px;
+  font-size: 16px;
+  border: none;
+}
+h2 {
+  text-align: center;
+  display: block;
+  font-weight: bold;
+}
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  margin-left: 180px;
+  margin-right: 180px;
+}
+.box {
+  margin-bottom: 15px;
+  width: 200px;
+  border-radius: 3px;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid rgb(230, 230, 230);
+  box-shadow: 0 0 5px rgb(230, 230, 230);
+}
+.box img {
+  width: 150px;
+}
+h4 {
+  display: block;
+  font-weight: bold;
+  font-size: 16px;
+}
+.box p {
+  margin: 16px 0px;
+  font-size: 16px;
+  opacity: .5;
+}
+.footer{
+  text-align: center;
+  background-color: #2c2b2b;
+  padding: 60px;
+  display: block;
+}
+.footer a{
+  font-size: 30px;
+  color: #1EDD88;
+}
+.footer p{
+  color:#6B6C6C;
+  display: block;
+}
+.fas {
+  color: #BF0F12;
+}
